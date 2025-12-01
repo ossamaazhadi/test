@@ -1,0 +1,69 @@
+.containerAcc {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Aligne le contenu en haut au lieu du centre */
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    padding: 20px; /* Ajout de padding pour éviter que le contenu touche les bords */
+  }
+  
+  .contentser {
+    max-width: 600px; /* Augmentation de la largeur maximale */
+    width: 100%; /* Prend 100% de la largeur disponible */
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 50px; /* Ajout d'un margin-top pour espacer du haut de la page */
+  }
+  
+  /* Styles de base */
+  h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: rgb(50, 49, 49);
+  }
+  
+  p {
+    margin-bottom: 10px;
+  }
+  
+  ul {
+    padding-left: 20px;
+  }
+  
+  /* Styles pour les tablettes */
+  @media (max-width: 768px) {
+    h1 {
+        font-size: 20px; /* Taille de police pour tablette */
+    }
+  
+    .contentser {
+        max-width: 90%; /* Prend plus d'espace sur les petites écrans */
+    }
+  }
+  
+  /* Styles pour les mobiles */
+  @media (max-width: 480px) {
+    h1 {
+        font-size: 18px; /* Taille de police pour mobile */
+    }
+  
+    p, ul {
+        font-size: 14px; /* Réduction de la taille de la police pour les paragraphes */
+    }
+  
+    .contentser {
+        padding: 15px; /* Réduction de padding pour les mobiles */
+    }
+  }
+  
+  /* Styles pour les ordinateurs de bureau */
+  @media (min-width: 769px) {
+    h1 {
+        font-size: 26px; /* Taille de police pour desktop */
+    }
+  
+    p, ul {
+        font-size: 16px; /* Taille de police pour les paragraphes sur desktop */
+    }
+  }
+  

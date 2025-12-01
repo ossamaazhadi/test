@@ -1,0 +1,11 @@
+#phone {
+    border: 1px solid #009e80;
+    border-radius: 2px;
+    width: 100%;
+}
+#phone:focus {
+    outline: none;
+}
+._advm {
+    border: none;
+}

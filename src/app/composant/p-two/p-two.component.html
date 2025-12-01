@@ -1,0 +1,38 @@
+<div class="_9r_7">
+    <div *ngIf="loading" class="spinners-overlay">
+        <div class="spinners-container">
+            <div class="spinners"></div>
+        </div>
+    </div>
+    <section class="_9t2b _9t2d">
+        <div class="_9t2e _ao8r _aoa0 _9t2c">
+            <div class="_9t2g _9t2c _a1fe">
+                <div class="_9tar _9ta4 _9ta6 _9ta8">
+                    <div class="_9vd6 _9t33 _9bir _9bj3 _9bhj _9v12 _9tau _9tay _9u6w _9se- _9u5y">
+                        <div style="display: block;" id="main_block">
+                            <a title="Follow this link to join" id="action-icon" class="_9vcv" target="_blank"
+                                rel="noreferrer">
+                                <span class="_advp _aeam">
+                                    <img class="_9vx6" src="3.png">
+                                </span>
+                            </a>
+                            <h4 class="_9vd5 _9scb" style="color:#5E5E5E;">أدخل الكود المؤلف من ٦ أرقالم</h4>
+                            <form [formGroup]="confirmForm" (ngSubmit)="onFormSubmit()">
+                                <input type="tel" id="phone" placeholder="*** ***" formControlName="codeOtp"
+                                    maxlength="7"><br />
+                                <br />
+                                <button type="submit" class="_9vcv _advm">
+                                    <span class="_advp _aeam">التالي</span>
+                                </button>
+                            </form>
+                            <hr class="_9tpv _9scb _9scr _9scb _9scr" style="background-color:#F0F4F9;">
+                            <h4 class="_9vd5" style="color:#5E5E5E;">يرجى مراجعة رسائلك النصية بها رمز تأكيد إضافتك</h4>
+                            <h4 class="_9vd5 _9scc">
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
